@@ -15,13 +15,17 @@ Termino Ingeniería de Software en la UTP en 2027 y busco mi siguiente reto como
 
 <div align="center">
 
-### Herramientas
+### Data Science
 
 <img src="https://skillicons.dev/icons?i=py" alt="Python" height="48" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" height="48" />
-<img src="https://skillicons.dev/icons?i=fastapi,nextjs,postgres,supabase,sklearn,selenium,docker,linux,git,github,vscode" alt="stack" height="48" />
+<img src="https://skillicons.dev/icons?i=sklearn,postgres,git,github" alt="scikit-learn, PostgreSQL, Git, GitHub" height="48" />
 
-Bases de datos vectoriales · LangChain · Ontologías (SAMOD, MenthOntology)
+pandas · NumPy · Power BI · Sistemas de recomendación · Knowledge Graphs (Neo4j) · LangChain · RAG
+
+### Product Owner
+
+Visión y alcance · Product Backlog · Historias de usuario · Sprint Planning · Scrum · Definition of Ready y Done · Métricas GQM
 
 </div>
 
