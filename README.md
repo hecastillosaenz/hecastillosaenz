@@ -17,11 +17,26 @@ Termino Ingeniería de Software en la UTP en 2027 y busco mi siguiente reto como
 
 ### Data Science
 
-<img src="https://skillicons.dev/icons?i=py" alt="Python" height="48" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" height="48" />
-<img src="https://skillicons.dev/icons?i=sklearn,postgres,git,github" alt="scikit-learn, PostgreSQL, Git, GitHub" height="48" />
+<table align="center">
+<tr>
+<td align="right"><b>Obtener y almacenar</b></td>
+<td align="left"><img src="https://skillicons.dev/icons?i=selenium,postgres,supabase" alt="Selenium, PostgreSQL, Supabase" height="48" /></td>
+</tr>
+<tr>
+<td align="right"><b>Analizar y modelar</b></td>
+<td align="left"><img src="https://skillicons.dev/icons?i=py" alt="Python" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" height="48" /> <img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" height="48" /> <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" alt="Power BI" height="48" /></td>
+</tr>
+<tr>
+<td align="right"><b>Llevar a producto</b></td>
+<td align="left"><img src="https://skillicons.dev/icons?i=fastapi,nextjs,docker" alt="FastAPI, Next.js, Docker" height="48" /></td>
+</tr>
+<tr>
+<td align="right"><b>Entorno de trabajo</b></td>
+<td align="left"><img src="https://skillicons.dev/icons?i=linux,git,github,vscode" alt="Linux, Git, GitHub, VS Code" height="48" /></td>
+</tr>
+</table>
 
-pandas · NumPy · Power BI · Sistemas de recomendación · Knowledge Graphs (Neo4j) · LangChain · RAG
+pandas · NumPy · Sistemas de recomendación · Bases de datos vectoriales · Knowledge Graphs (Neo4j) · LangChain · RAG · Ontologías (SAMOD, MenthOntology)
 
 ### Product Owner
 
