@@ -10,6 +10,7 @@ En 2024 entré a una ONG educativa en Panamá a construir un sistema de recomend
 Hoy, en Fundación Ayudinga, trabajo en el caso difícil: qué recomendarle a alguien de quien no sabes nada.
 Fuera de ahí me muevo entre producto y datos, como en esta [plataforma de valuación inmobiliaria](https://github.com/hecastillosaenz/Real-Estate-Intelligence-Platform) que coordiné.
 En su recta final me sumé como Product Owner y Scrum Master a [Apto](https://github.com/hecastillosaenz/apto-showcase), una plataforma para seguir expedientes de impacto ambiental.
+Y para saber qué me falta por aprender, construí [una app que genera y corrige retos de Data Science](https://github.com/hecastillosaenz/skill-evaluator-showcase) y dibuja el mapa de mis vacíos.
 Termino Ingeniería de Software en la UTP en 2027 y busco mi siguiente reto como Data Scientist junior, donde un modelo cambie una decisión real.
 
 ---
