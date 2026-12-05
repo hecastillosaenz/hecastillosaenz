@@ -1,4 +1,10 @@
+<div align="center">
+
 # Helio Castillo
+
+**Data Scientist Jr · Software Engineer · Product Owner**
+
+</div>
 
 En 2024 entré a una ONG educativa en Panamá a construir un sistema de recomendación, y terminé aprendiendo que antes de recomendar hay que entender: implementé FunkSVD desde cero y modelé el currículo como un knowledge graph (Neo4j, LangChain).
 Hoy, en Fundación Ayudinga, trabajo en el caso difícil: qué recomendarle a alguien de quien no sabes nada.
