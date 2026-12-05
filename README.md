@@ -23,7 +23,7 @@ Termino Ingeniería de Software en la UTP en 2027 y busco mi siguiente reto como
 <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" alt="Power BI" height="48" />
 <img src="https://skillicons.dev/icons?i=postgres,supabase,selenium,fastapi,nextjs,docker,linux,git,github,vscode" alt="stack" height="48" />
 
-Bases de datos vectoriales · LangChain · Ontologías (SAMOD, MenthOntology)
+Sistemas de recomendación · Filtrado colaborativo · Backtesting · Limpieza y análisis de datos · Segmentación (K-Means) · KNN y Random Forest · Embeddings y RAG · Knowledge Graphs
 
 Product Backlog · Sprint Planning · Scrum · Historias de usuario · Métricas GQM
 
