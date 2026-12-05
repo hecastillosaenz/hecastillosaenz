@@ -15,32 +15,17 @@ Termino Ingeniería de Software en la UTP en 2027 y busco mi siguiente reto como
 
 <div align="center">
 
-### Data Science
+### Herramientas
 
-<table align="center">
-<tr>
-<td align="right"><b>Obtener y almacenar</b></td>
-<td align="left"><img src="https://skillicons.dev/icons?i=selenium,postgres,supabase" alt="Selenium, PostgreSQL, Supabase" height="48" /></td>
-</tr>
-<tr>
-<td align="right"><b>Analizar y modelar</b></td>
-<td align="left"><img src="https://skillicons.dev/icons?i=py" alt="Python" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" height="48" /> <img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" height="48" /> <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" alt="Power BI" height="48" /></td>
-</tr>
-<tr>
-<td align="right"><b>Llevar a producto</b></td>
-<td align="left"><img src="https://skillicons.dev/icons?i=fastapi,nextjs,docker" alt="FastAPI, Next.js, Docker" height="48" /></td>
-</tr>
-<tr>
-<td align="right"><b>Entorno de trabajo</b></td>
-<td align="left"><img src="https://skillicons.dev/icons?i=linux,git,github,vscode" alt="Linux, Git, GitHub, VS Code" height="48" /></td>
-</tr>
-</table>
+<img src="https://skillicons.dev/icons?i=py" alt="Python" height="48" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" height="48" />
+<img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" height="48" />
+<img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" alt="Power BI" height="48" />
+<img src="https://skillicons.dev/icons?i=postgres,supabase,selenium,fastapi,nextjs,docker,linux,git,github,vscode" alt="stack" height="48" />
 
-pandas · NumPy · Sistemas de recomendación · Bases de datos vectoriales · Knowledge Graphs (Neo4j) · LangChain · RAG · Ontologías (SAMOD, MenthOntology)
+Bases de datos vectoriales · LangChain · Ontologías (SAMOD, MenthOntology)
 
-### Product Owner
-
-Visión y alcance · Product Backlog · Historias de usuario · Sprint Planning · Scrum · Definition of Ready y Done · Métricas GQM
+Product Backlog · Sprint Planning · Scrum · Historias de usuario · Métricas GQM
 
 </div>
 
