@@ -8,7 +8,7 @@
 
 En 2024 entré a una ONG educativa en Panamá a construir un sistema de recomendación, y terminé aprendiendo que antes de recomendar hay que entender: implementé FunkSVD desde cero y modelé el currículo como un knowledge graph (Neo4j, LangChain).
 Hoy, en Fundación Ayudinga, trabajo en el caso difícil: qué recomendarle a alguien de quien no sabes nada.
-Fuera de ahí junto producto y datos: lideré equipos en una [plataforma de valuación inmobiliaria](https://github.com/hecastillosaenz/reip-showcase) y una [bolsa de empleo para la UTP](https://github.com/hecastillosaenz/portal-utp-showcase), fui Product Owner y Scrum Master en [Apto](https://github.com/hecastillosaenz/apto-showcase) y en un [resumen clínico seguro e interoperable](https://github.com/hecastillosaenz/rcis-showcase) y construí [una app de retos de Data Science](https://github.com/hecastillosaenz/skill-evaluator-showcase) para ver qué me falta.
+Fuera de ahí junto producto y datos: lideré equipos en una [plataforma de valuación inmobiliaria](https://github.com/hecastillosaenz/reip-showcase) y una [bolsa de empleo para la UTP](https://github.com/hecastillosaenz/portal-utp-showcase), fui Product Owner y Scrum Master en [Apto](https://github.com/hecastillosaenz/apto-showcase) y en un [resumen clínico seguro e interoperable](https://github.com/hecastillosaenz/rcis-showcase), y construí [una app de retos de Data Science](https://github.com/hecastillosaenz/skill-evaluator-showcase) para ver qué me falta.
 Termino Ingeniería de Software en la UTP en 2027 y busco mi siguiente reto como Data Scientist junior, donde un modelo cambie una decisión real.
 
 ---
